@@ -1,65 +1,50 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
+    <main className="flex min-h-screen flex-col items-center justify-center bg-[#0f1923] text-white p-24 relative overflow-hidden">
+      
+      <div className="z-10 text-center space-y-6">
+        {/* Title Section */}
+        <div className="space-y-2">
+          <h2 className="text-[#ff4655] font-bold tracking-widest text-sm uppercase">
+            All-in-one Performance Hub
+          </h2>
+          <h1 className="text-7xl font-black uppercase tracking-tighter leading-none" style={{ fontFamily: 'Impact, sans-serif' }}>
+            VALORANT<br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-zinc-400">
+              STACK CONTROL
+            </span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+
+        {/* Divider Line */}
+        <div className="w-24 h-1 bg-[#ff4655] mx-auto my-8"></div>
+
+        {/* The Login Button with "Chopped" Corners */}
+        <button 
+          className="group relative bg-[#ff4655] text-white font-bold uppercase tracking-widest text-sm py-4 px-10 transition-all hover:bg-[#ff4655]/90 hover:translate-y-1 active:scale-95"
+          style={{ 
+            clipPath: 'polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px)' 
+          }}
+        >
+          <div className="flex items-center gap-4">
+            <span>Login with Riot</span>
+            
+            {/* The Fixed SVG Icon */}
+            <div className="w-6 h-6">
+              <svg 
+                viewBox="0 0 773 682" 
+                className="w-full h-full fill-white group-hover:scale-110 transition-transform" 
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path 
+                  fillRule="evenodd" 
+                  d="M732.75,681.8966577866371C731.5125,681.8398195692874 662.6446488835896,670.4369684528777 579.7103308524214,656.5569886390599C496.7760128212531,642.6770088252421 428.55779247896476,630.9110128212553 428.1142856473361,630.4103308524228C427.6707788157074,629.9096488835903 425.8649984069061,621.2211315252123 424.1014402944444,611.1025145004719C422.3378821819826,600.9838974757314 421.25610252427094,592.3933161395678 421.69748549952965,592.0123337534417C422.13886847478835,591.6313513673155 491.575,582.8982747427804 576.0,572.6054968100301C660.425,562.3127188772798 730.7375,553.6550453438249 732.25,553.3662222912412L735.0,552.8410894683618L735.0,617.4205447341809L735.0,682.0L732.75,681.8966577866371zM104.84725170448223,581.4340857778402C102.61859324403478,581.8348400688835 102.08867127178598,581.4785682293576 101.53250682641345,579.2055496591036C101.16840870601041,577.7174973465966 78.40854989415153,490.98827227579073 50.95504280006038,386.47393839064614C23.501535705969232,281.9596045055015 0.7707481670076292,195.10374083503868 0.44218160236792414,193.4609080118399C-0.10731126251602996,190.71344368741973 0.1951135613317323,190.3037378659331 4.21385900826828,188.3512805338232C6.61684814615318,187.18381824411279 99.23927088024573,144.24736238709235 210.0414650840295,92.93693418488888L411.5,-0.3547534554810454L573.25,40.06826619209443L735.0,80.4912858396699L735.0,292.12064291983495L734.9999999999999,503.75L732.25,504.26388099973025C730.7375,504.5465155495819 700.6077197175371,508.2979852671287 665.2949327056378,512.6004803720564C629.9821456937386,516.9029754769842 600.8555611098917,520.188894443255 600.569189185978,519.9025225193249C600.2828172620642,519.6161505953947 588.3125139546482,452.58343087784795 573.968515169498,370.94092314699867C559.6245163843478,289.2984154161494 547.5761009681947,221.77112444467602 547.1942586891579,220.88027654372448C546.5975262332473,219.4880843089659 544.7952075006934,220.025877358243 534.3641164900368,224.70865671383297C525.0857015838163,228.87397074772065 522.3094141636666,230.55035353657445 522.5730155565097,231.8283801701085C522.7626459735494,232.74777107654882 528.6367996102856,299.3119939427386 535.6266903048123,379.748875428308C542.616580999339,460.1857569138774 548.1002416949589,526.2330916383497 547.8126029617454,526.5207303715797C547.5249642285319,526.8083691048098 518.1387639102569,530.6338751620713 482.50993558780095,535.0218549432718C446.88110726534507,539.4098347244723 416.4409419898124,543.0 414.8651238643951,543.0C413.2893057389778,543.0 412.0,542.579103575058 412.0,542.0646746112399C412.0,541.5502456474218 401.1741388828947,479.79938453031866 387.942530850877,404.8405387954551C374.71092281885933,329.8816930605915 363.7958176306046,268.462484297277 363.6867415436441,268.3534082103117C363.57766545668363,268.2443321233465 358.203526573789,270.47752053305595 351.74421069276707,273.3160491207772C340.5027746471666,278.25606725431203 339.99958081865293,278.6059335651484 339.99020842819687,281.4885050946807C339.98482306370516,283.1448272926063 345.19005776788765,344.05726529581597 351.5573966597136,416.8494784351466C357.9247355515396,489.6416915744772 362.99164175885096,549.326346649693 362.81718823151675,549.4820452689596C362.64273470418254,549.637743888226 332.60977399039075,553.4302525828008 296.0772755342017,557.9098423680143C259.5447770780126,562.389432153228 229.3480509392898,565.7047770780122 228.97343967037324,565.2772755342014C228.59882840145664,564.8497739903906 218.49447965306115,508.70000000000005 206.5193313406054,440.5C194.5441830281497,372.29999999999995 184.61622978924325,316.35032062237264 184.45721303192445,316.1673791608281C184.29819627460566,315.9844376992835 178.84277103261041,318.1799250948851 172.3340458274906,321.0462400399428C165.82532062237078,323.9125549850005 160.36893232384637,326.3683020387802 160.20873849743634,326.50345571500884C160.04854467102632,326.63860939123754 164.72528903890924,381.7163776277532 170.60150375939833,448.89849624059934C176.47771847988741,516.0806148534455 181.04668133691507,571.2866519964189 180.75475455279306,571.5785787805404C180.46282776867105,571.8705055646619 163.86108340078817,574.100091185976 143.86198929083108,576.5332134945718C123.86289518087398,578.9663358031677 106.306263267017,581.1717283306384 104.84725170448223,581.4340857778402z" 
+                />
+              </svg>
+            </div>
+          </div>
+        </button>
+      </div>
+    </main>
   );
 }
